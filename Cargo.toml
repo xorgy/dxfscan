@@ -1,0 +1,19 @@
+[package]
+name = "dxfscan"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Binary DXF parser with typed entity data and lookup indices"
+license = "ISC"
+repository = "https://github.com/xorgy/dxfscan"
+keywords = ["dxf", "autocad", "cad", "parser"]
+categories = ["parser-implementations", "no-std"]
+
+[features]
+default = ["std"]
+std = []
+
+[dev-dependencies]
+dxfbin = "0.1"
+
+[dependencies]
